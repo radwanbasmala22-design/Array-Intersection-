@@ -1,0 +1,6 @@
+{
+  "name": "Array Intersection Lab",
+  "description": "Interactive algorithm workbench, step visualizer, fair benchmark suite, and complete evaluation deliverables for Project 09: Array Intersection (Theory of Algorithms).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
